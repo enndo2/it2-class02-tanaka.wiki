@@ -17,13 +17,13 @@ GitHub に向かう、GitHub 上でユーザー名は、ユーザー名 (また�
 
 あなたの好みのテキストエディターをつかむし、index.html ファイルをプロジェクトに追加。
 
-<!DOCTYPE html>
-<html>
-<body>
-<h1>Hello World</h1>
-<p>I'm hosted with GitHub Pages.</p>
-</body>
-</html>
+`<!DOCTYPE html>`  
+`<html>`  
+`<body>`  
+`<h1>Hello World</h1>`  
+`<p>I'm hosted with GitHub Pages.</p>`  
+`</body>`  
+`</html>`  
 
 
 ４、コミット ・同期
